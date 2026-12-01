@@ -87,7 +87,17 @@ These are some of what's used to ensure power can continue flowing if there is a
 * Dual Power Supplies
 * Managed Power Distribution Units(PDUs)
 * Batter Backups and Uninterruptible Power Supplies(UPSs)
-* Generators 
+* Generators
+
+## Deception Technologies 
+
+This is tech that's used to "bait" attackers attempting to gain access into our environments. This increases the cost, time, and resources of the attacker attempting to access our systems. It also has the possibility of being able to catch the attacker or give us information on the attacks.  Here are some of the technologies:
+
+* Honeypots - This is a fake system meant to lure attackers
+* Honeynets - This would be a fake network of systems. If a honeypot were the server, a honeynet would be the "fake" network of that server
+* Honeyfiles - A fake file placed somewhere where an attacker may attempt to access 
+* Honeytokens - Fake data or credentials
+* Fake telemetry - Fake activity/information. For example, fake network traffic which an attack may see and think to be a vulnerability 
 
 # Module 8 - Vulnerability Management 
 
