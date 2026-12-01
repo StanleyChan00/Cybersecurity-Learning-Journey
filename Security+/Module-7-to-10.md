@@ -123,6 +123,8 @@ This is tech that's used to "bait" attackers attempting to gain access into our 
 
 **Jailbreaking:** Removing the restrictions on an iPhone and gaining elevated access to the device
 
+**Race Condition:** A vulnerability that occurs when an two or more processes occur at the same time. For example, if someone has $100 in their bank account and 2 transactions happen at the exact same time to withdraw $80, both transactions will check the balance and believe there to be enough money. However, they execute at the same time and thus $160 gets withdrawn despite there only being $100 in the account 
+
 # Module 9 - Evaluate Network Security Capabilities 
 
 
