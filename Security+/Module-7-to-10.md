@@ -111,8 +111,9 @@ This is tech that's used to "bait" attackers attempting to gain access into our 
 * Virtualization Vulnerabilities - Leaking from the VM to the host and possible other VMs.
 * Applications 
 
+**Zero-Day Vulnerabilities:** Vulnerabilities that are just discovered and exploited before it's known or before there is any time to protect against it.
 
-
+**Misconfiguration Vulnerabilities:** Weak or poorly done configurations that are open to attack. Examples - having the default Username/Passwords or IP address of the router. Open ports or unused services, etc... 
 
 # Module 9 - Evaluate Network Security Capabilities 
 
