@@ -115,6 +115,14 @@ This is tech that's used to "bait" attackers attempting to gain access into our 
 
 **Misconfiguration Vulnerabilities:** Weak or poorly done configurations that are open to attack. Examples - having the default Username/Passwords or IP address of the router. Open ports or unused services, etc... 
 
+**Cryptographic Vulnerabilities:** Weaknesses in cryptographic solutions 
+
+**Sideloading:** Downloading an application on a device from somewhere other than its official app store 
+
+**Rooting:** Jailbreaking but on Android
+
+**Jailbreaking:** Removing the restrictions on an iPhone and gaining elevated access to the device
+
 # Module 9 - Evaluate Network Security Capabilities 
 
 
