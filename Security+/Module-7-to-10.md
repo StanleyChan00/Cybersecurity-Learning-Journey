@@ -101,6 +101,16 @@ This is tech that's used to "bait" attackers attempting to gain access into our 
 
 # Module 8 - Vulnerability Management 
 
+## Device & OS Vulnerabilities
+
+### Types of Vulnerabilities 
+
+* Legacy Systems 
+* End-of-Life(EOL) Systems - Systems that are retired and no longer supported.
+* Firmware Vulnerabilities - Wrong, malicious, or outdated firmware being installed
+* Virtualization Vulnerabilities - Leaking from the VM to the host and possible other VMs.
+* Applications 
+
 
 
 
