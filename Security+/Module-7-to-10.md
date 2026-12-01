@@ -80,6 +80,15 @@ The following are some of the risks of not properly planning for capacity.
 * Rapid Hiring - Hiring occuring too rapidly can be an issue. For example, who will train them all? Who will they be shadowing?
 * Layoffs - This is also an issue especially in regards to access control and identity management. They all needed to be offboarded correctly to ensure they do not have access to things they should not have access to anymore
 
+### Power Redundancy
+
+These are some of what's used to ensure power can continue flowing if there is a power outage. 
+
+* Dual Power Supplies
+* Managed Power Distribution Units(PDUs)
+* Batter Backups and Uninterruptible Power Supplies(UPSs)
+* Generators 
+
 # Module 8 - Vulnerability Management 
 
 
